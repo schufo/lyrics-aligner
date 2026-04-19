@@ -32,7 +32,7 @@ for file in lyrics_files:
             for word in words:
                 unique_words.add(word)
 
-unique_words.remove('')
+unique_words.discard('')
 
 # create .txt-file
 word_file_path = 'files/{}_word_list.txt'.format(args.dataset_name)
